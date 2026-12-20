@@ -3,13 +3,13 @@
    Alle Knöpfe "Fotos schicken" / "Kontakt" öffnen WhatsApp.
    Der Link steht zusätzlich fest im HTML (href), damit er auch ohne
    JavaScript funktioniert. WhatsApp-Nummer eintragen: in allen Dateien
-   "49XXXXXXXXXX" suchen und durch die echte Nummer ersetzen
+   "380633776049" suchen und durch die echte Nummer ersetzen
    (nur Ziffern, mit 49 vorne, ohne + und ohne 0).
    Solange dort noch "XXXX" steht, öffnen die Knöpfe stattdessen eine
    E-Mail an die Adresse unten.
    =================================================================== */
 var CONTACT = {
-  whatsapp: "https://wa.me/49XXXXXXXXXX",  // TODO: echte WhatsApp-Nummer
+  whatsapp: "https://wa.me/380633776049",  // WhatsApp (Alina), eingetragen 20.12
   messageText: "Guten Tag, ich interessiere mich für die Sanierung meines Futtertisches.",
   email: "gerhard.weitz@arcor.de",
   emailSubject: "Anfrage Futtertisch",
