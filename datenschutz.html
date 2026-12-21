@@ -14,13 +14,13 @@
   <meta property="og:site_name" content="Firma Weitz">
   <meta property="og:title" content="Datenschutzerklärung | Firma Weitz">
   <meta property="og:url" content="https://weitz-bodensysteme.de/datenschutz.html">
-  <meta property="og:image" content="https://weitz-bodensysteme.de/og-image.png?v=a049cd2c">
+  <meta property="og:image" content="https://weitz-bodensysteme.de/og-image.png?v=3f6359d7">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Firma Weitz – Futtertischsanierung in Bad Königshofen und Umgebung. Schema: Futtertisch vorher rau, nachher glatt beschichtet">
+  <meta property="og:image:alt" content="Firma Weitz – Futtertischsanierung deutschlandweit. Schema: Futtertisch vorher rau, nachher glatt beschichtet">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://weitz-bodensysteme.de/og-image.png?v=a049cd2c">
+  <meta name="twitter:image" content="https://weitz-bodensysteme.de/og-image.png?v=3f6359d7">
 </head>
 <body>
 
@@ -38,7 +38,9 @@
     <p>Uns ist wichtig, dass Sie wissen, was mit Ihren Daten passiert, wenn Sie diese Website besuchen oder uns kontaktieren. Hier erklären wir das in einfachen Worten.</p>
 
     <h2>1. Kurz gesagt</h2>
-    <p>Diese Website setzt <strong>keine Cookies</strong>, nutzt <strong>keine Analyse- oder Werbe-Tracker</strong> und lädt <strong>keine Schriften oder Skripte von fremden Servern</strong>. Es gibt auch <strong>kein Kontaktformular</strong>.</p>
+    <p data-tracking="off">Diese Website setzt <strong>keine Cookies</strong>, nutzt <strong>keine Analyse- oder Werbe-Tracker</strong> und lädt <strong>keine Schriften oder Skripte von fremden Servern</strong>. Es gibt auch <strong>kein Kontaktformular</strong>.</p>
+    <!-- Wird nur angezeigt, wenn in consent.js eine Google-ID eingetragen ist (dann verschwindet der Absatz darüber). -->
+    <p data-tracking="on" hidden>Ohne Ihre Einwilligung setzt diese Website <strong>keine Cookies</strong>, nutzt <strong>keine Analyse- oder Werbe-Tracker</strong> und lädt <strong>keine Skripte von fremden Servern</strong>. Nur wenn Sie im Cookie-Hinweis „Alle akzeptieren“ wählen, setzen wir <strong>Google Analytics 4</strong> und das <strong>Conversion-Tracking von Google Ads</strong> ein (siehe Abschnitt 6). Schriften laden wir nie von fremden Servern. Es gibt <strong>kein Kontaktformular</strong>.</p>
     <p>Daten von Ihnen werden nur dann verarbeitet, wenn Sie selbst aktiv werden: wenn Sie uns schreiben oder anrufen, oder wenn Sie auf „Jetzt anrufen“ tippen und mit unserer digitalen Sprach-Assistentin sprechen (siehe Abschnitt 5).</p>
 
     <h2>2. Verantwortlicher</h2>
@@ -64,6 +66,39 @@
     <p>Zweck ist die Bearbeitung Ihrer Anfrage und die Vorbereitung eines Angebots. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Die Nutzung ist freiwillig – Sie können uns stattdessen jederzeit über WhatsApp, per E-Mail oder Telefon erreichen.</p>
     <p>ElevenLabs hat seinen Sitz in den USA, dabei kann eine Übermittlung Ihrer Daten in die USA stattfinden. Einzelheiten zur Verarbeitung finden Sie in der <a href="https://elevenlabs.io/privacy-policy" rel="noopener">Datenschutzerklärung von ElevenLabs</a>. Das Programm für die Sprachverbindung wird von dieser Website selbst geladen, nicht von fremden Servern.</p>
 
+    <!-- ===== GOOGLE ANALYTICS 4 / GOOGLE ADS =====
+         Bleibt unsichtbar (hidden), solange in consent.js keine ID steht. Mit ID blendet consent.js
+         diesen Abschnitt ein und zählt die Abschnittsnummern neu durch.
+         TODO bestätigen/juristisch prüfen vor dem Einschalten:
+         - in Google Analytics: Datenaufbewahrung auf 14 Monate stellen, Google-Signale aus,
+           detaillierte Standort-/Gerätedaten für die EU aus, Auftragsverarbeitung (Data Processing Terms) annehmen
+         - in Google Ads: kein Remarketing / keine Zielgruppen aus Website-Besuchern anlegen -->
+    <section id="google" data-tracking="on" hidden>
+      <h2>6. Google Analytics 4 und Google Ads (nur mit Ihrer Einwilligung)</h2>
+      <p>Wenn Sie im Cookie-Hinweis „Alle akzeptieren“ wählen, nutzen wir zwei Dienste von Google: <strong>Google Analytics 4</strong> (Besucherstatistik) und das <strong>Conversion-Tracking von Google Ads</strong> (Erfolgsmessung unserer Anzeigen). Anbieter ist für Nutzer in der EU die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Dabei können Daten auch an die Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA, übermittelt werden.</p>
+      <p>Wählen Sie „Nur notwendige“ oder treffen Sie keine Wahl, wird keiner der beiden Dienste geladen. Dann werden keine Google-Cookies gesetzt und keine Daten an Google übertragen.</p>
+
+      <h3>Google Analytics 4</h3>
+      <p>Google Analytics zeigt uns, wie Besucher unsere Website nutzen: welche Seiten aufgerufen werden, wie lange, auf welchem Weg Sie zu uns gekommen sind (zum Beispiel über eine Suchmaschine oder eine Anzeige) und ob Sie auf „Fotos schicken“, „Jetzt anrufen“ oder die Telefonnummer tippen. Dafür setzt Google Cookies (zum Beispiel „_ga“ und „_ga_…“) und verarbeitet insbesondere: aufgerufene Seiten und Klicks, den ungefähren Standort (Land, Region, Stadt), Gerät, Browser und Betriebssystem, Bildschirmgröße, die Seite, von der Sie kommen, sowie eine zufällige Kennung Ihres Browsers. IP-Adressen werden in Google Analytics 4 nicht gespeichert; Google nutzt sie nur kurz, um den ungefähren Standort zu bestimmen. Wir sehen die Auswertungen nur zusammengefasst, nicht für einzelne Personen. Google-Signale und personalisierte Werbung über Google Analytics haben wir abgeschaltet.</p>
+
+      <h3>Google Ads Conversion-Tracking</h3>
+      <p>Wir schalten Anzeigen bei Google. Mit dem Conversion-Tracking messen wir, ob jemand nach dem Klick auf eine unserer Anzeigen Kontakt mit uns aufnimmt, zum Beispiel auf „Fotos schicken“ oder die Telefonnummer tippt. Dafür setzt Google Cookies (zum Beispiel „_gcl_au“ und „_gcl_aw“). Wir erfahren dabei nur, wie viele Kontakte über unsere Anzeigen zustande kommen, nicht, wer Sie sind. Sind Sie bei Google angemeldet, kann Google die Daten Ihrem Google-Konto zuordnen; darauf haben wir keinen Einfluss. <strong>Remarketing</strong>, also Ihnen später gezielt Werbung von uns anzuzeigen, nutzen wir <strong>nicht</strong>.</p>
+
+      <h3>Rechtsgrundlage</h3>
+      <p>Cookies und ähnliche Informationen auf Ihrem Gerät speichern oder auslesen wir für diese Dienste nur mit Ihrer Einwilligung nach <strong>§ 25 Abs. 1 TDDDG</strong>. Die weitere Verarbeitung Ihrer Daten beruht ebenfalls auf Ihrer Einwilligung nach <strong>Art. 6 Abs. 1 lit. a DSGVO</strong>. Die Einwilligung ist freiwillig; die Website funktioniert ohne sie genauso.</p>
+
+      <h3>Übermittlung in die USA</h3>
+      <p>Die Google LLC ist nach dem <strong>EU-US Data Privacy Framework</strong> zertifiziert. Für Übermittlungen an zertifizierte Unternehmen in den USA hat die EU-Kommission ein angemessenes Datenschutzniveau festgestellt (Angemessenheitsbeschluss nach Art. 45 DSGVO). Die Zertifizierung können Sie hier einsehen: <a href="https://www.dataprivacyframework.gov/" rel="noopener">dataprivacyframework.gov</a>.</p>
+
+      <h3>Speicherdauer</h3>
+      <p>Die Google-Analytics-Cookies „_ga“ und „_ga_…“ bleiben bis zu 2 Jahre in Ihrem Browser gespeichert, die Google-Ads-Cookies „_gcl_au“ und „_gcl_aw“ bis zu 90 Tage, sofern Sie sie nicht vorher löschen. Daten in Google Analytics werden nach 14 Monaten automatisch gelöscht.</p>
+      <p>Ihre Auswahl im Cookie-Hinweis speichern wir in Ihrem Browser (localStorage), damit wir nicht bei jedem Besuch neu fragen. Sie bleibt dort 12 Monate, danach fragen wir erneut. Dabei werden keine Daten an uns oder an Dritte übertragen. Dieses Speichern ist technisch notwendig (§ 25 Abs. 2 Nr. 2 TDDDG).</p>
+
+      <h3>Widerruf</h3>
+      <p>Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen oder ändern: über den Link <button type="button" class="linkbtn" data-cookie-settings>„Cookie-Einstellungen“</button> unten auf jeder Seite. Wählen Sie dort „Nur notwendige“, werden die Google-Dienste beendet und die Google-Cookies dieser Website gelöscht. Die bis dahin erfolgte Verarbeitung bleibt rechtmäßig.</p>
+      <p>Weitere Informationen: <a href="https://policies.google.com/privacy?hl=de" rel="noopener">Datenschutzerklärung von Google</a> · <a href="https://business.safety.google/privacy/?hl=de" rel="noopener">Datenschutz bei Google-Werbeprodukten</a>.</p>
+    </section>
+
     <h2>6. Ihre Rechte</h2>
     <p>Sie haben jederzeit das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Wenden Sie sich dafür einfach an den oben genannten Verantwortlichen. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel in dem Bundesland, in dem Sie wohnen.</p>
 
@@ -83,9 +118,11 @@
     <nav class="footer-links" aria-label="Rechtliches">
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>
+      <button type="button" class="footer-linkbtn" data-cookie-settings hidden>Cookie-Einstellungen</button>
     </nav>
   </div>
 </footer>
 <script src="app.js"></script>
+<script src="consent.js"></script>
 </body>
 </html>
