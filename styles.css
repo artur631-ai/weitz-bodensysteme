@@ -261,11 +261,13 @@ p { margin: 0 0 1em; }
 .placeholder { background: var(--warn-bg); padding: 0 4px; border-radius: 4px; }
 .notice { background: var(--warn-bg); border: 1px solid #e6d58a; border-radius: 10px; padding: 14px 16px; margin: 0 0 24px; }
 
-/* ---------- Sprach-Assistentin "Jetzt anrufen" (voice.js) ---------- */
+/* ---------- Sprach-Assistentin "Mit Assistentin sprechen" (voice.js) ---------- */
 .btn-voice { border-color: var(--green-700); }
 .btn-voice.is-active { background: var(--green-100); }
 .voice-note { font-size: 16px; }
-.final-cta .btn-voice { background: transparent; color: #fff; border-color: #c7cbe3; }
+.voice-cta { margin: 22px auto 0; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.18); max-width: 520px; }
+.voice-cta .voice-note { margin-top: 8px; }
+.final-cta .btn-voice { background: transparent; color: #fff; border-color: rgba(199,203,227,.6); }
 .final-cta .btn-voice:hover, .final-cta .btn-voice.is-active { background: rgba(255,255,255,.12); color: #fff; }
 .final-cta .voice-note { color: #d7dae9; }
 @media (max-width: 560px) { .final-cta .cta-row .btn { width: 100%; } }

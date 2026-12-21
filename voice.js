@@ -1,6 +1,6 @@
 /* ===================================================================
    SPRACH-ASSISTENTIN "EVA" (ElevenLabs Conversational AI)
-   Knopf "Jetzt anrufen" startet ein Gespräch direkt im Browser.
+   Knopf "Mit Assistentin sprechen" startet ein Gespräch direkt im Browser.
    - Das Programm (vendor/elevenlabs-client.min.js) liegt auf DIESEM Server
      und wird erst beim Tippen auf den Knopf geladen.
    - Erst dann wird eine Verbindung zu ElevenLabs aufgebaut.
@@ -93,7 +93,7 @@ var VOICE = {
     var name = err && (err.name || "");
     if (name === "NotAllowedError" || name === "SecurityError") {
       return ["Mikrofon ist gesperrt",
-              "Bitte erlauben Sie das Mikrofon (Schloss-Symbol neben der Adresse) und tippen Sie noch einmal auf „Jetzt anrufen“. Oder schicken Sie uns Fotos per WhatsApp oder E-Mail."];
+              "Bitte erlauben Sie das Mikrofon (Schloss-Symbol neben der Adresse) und tippen Sie noch einmal auf „Mit Assistentin sprechen“. Oder schicken Sie uns Fotos per WhatsApp oder E-Mail."];
     }
     if (name === "NotFoundError" || name === "NotReadableError") {
       return ["Kein Mikrofon gefunden",
