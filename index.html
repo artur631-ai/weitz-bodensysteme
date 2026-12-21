@@ -703,7 +703,8 @@
   <!-- ===== 9. WEITERE ARBEITEN: auf Wunsch des Inhabers vorerst ausgeblendet (20.12) ===== -->
 
   <!-- ===== 10. LETZTER AUFRUF ===== -->
-  <!-- "Jetzt anrufen" = Sprach-Assistentin im Browser (voice.js, ElevenLabs), keine Telefonnummer nötig. -->
+  <!-- "Jetzt anrufen" = echter Anruf (tel:, Nummer aus CONTACT.phone in app.js), zählt als Lead (consent.js).
+       "Mit Assistentin sprechen" = Sprach-Assistentin im Browser (voice.js, ElevenLabs), nur hier im letzten Aufruf. -->
   <section class="section-dark final-cta" aria-labelledby="final-h">
     <div class="container">
       <h2 id="final-h">Schicken Sie 3 Fotos vom Futtertisch</h2>
@@ -713,15 +714,21 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M9 2 7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9Zm3 15a5 5 0 1 1 0-10 5 5 0 0 1 0 10Zm0-1.8a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z"/></svg>
           Fotos schicken – Einschätzung bekommen
         </a>
-        <button type="button" class="btn btn-secondary btn-big btn-voice" data-voice aria-pressed="false">
+        <a class="btn btn-secondary btn-big" data-link="tel" href="tel:+491742801111">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
           Jetzt anrufen
-        </button>
+        </a>
       </div>
       <!-- TODO bestätigen: "Antwort meist am selben Tag" -->
       <p class="cta-note">Antwort meist am selben Tag.</p>
-      <p class="cta-note voice-note">Sprechen Sie direkt im Browser mit unserer digitalen Assistentin. Mikrofon erlauben – fertig.</p>
-      <p class="cta-note cta-phone">Oder direkt anrufen: <a href="tel:+491742801111">0174 2801111</a></p>
+      <p class="cta-note cta-phone">Telefon: <a data-link="tel" href="tel:+491742801111">0174 2801111</a></p>
+      <div class="voice-cta">
+        <button type="button" class="btn btn-ghost btn-voice" data-voice aria-pressed="false" aria-describedby="voice-note">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5.3-3c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.48 6-3.3 6-6.72h-1.7Z"/></svg>
+          Mit Assistentin sprechen
+        </button>
+        <p id="voice-note" class="cta-note voice-note">Sprechen Sie direkt im Browser mit unserer digitalen Assistentin. Mikrofon erlauben – fertig.</p>
+      </div>
     </div>
   </section>
 </main>
@@ -745,10 +752,10 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M9 2 7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9Zm3 15a5 5 0 1 1 0-10 5 5 0 0 1 0 10Zm0-1.8a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z"/></svg>
     Fotos schicken
   </a>
-  <button type="button" class="btn btn-secondary btn-voice" data-voice aria-pressed="false">
+  <a class="btn btn-secondary" data-link="tel" href="tel:+491742801111">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
     Jetzt anrufen
-  </button>
+  </a>
 </div>
 
 <script src="app.js"></script>
