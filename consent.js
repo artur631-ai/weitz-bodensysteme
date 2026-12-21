@@ -16,7 +16,7 @@
    - Auswahl liegt 12 Monate im localStorage ("weitz-consent"), danach neu fragen.
    - Widerruf: Link "Cookie-Einstellungen" im Fuß jeder Seite.
    =================================================================== */
-const TRACKING = { ga4: '', ads: '', adsLabel: '' };
+const TRACKING = { ga4: 'G-YY6WWZNXEE', ads: '', adsLabel: '' };
 /* =================================================================== */
 
 (function () {
